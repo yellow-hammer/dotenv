@@ -1,5 +1,11 @@
 # dotenv
 
+<!-- Заглушка: подставить идентификатор репозитория в OpenYellow
+[![OpenYellow](https://openyellow.openintegrations.dev/data/badges/ID.svg)](https://openyellow.org/grid?filter=top&repo=ID)
+-->
+[![telegram chat](https://img.shields.io/badge/telegram-chat-green.svg)](https://t.me/wonder_yellow)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/yellow-hammer/dotenv)
+
 Разбор файлов `.env` для OneScript: тот же файл конфигурации, что читают Docker Compose и инструменты других языков.
 
 Конфигурация приложения хранится в файле рядом с проектом, а не в исходном коде: пароли и адреса не попадают в репозиторий, а окружения различаются одним файлом.
